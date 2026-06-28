@@ -1,0 +1,21 @@
+# Ignorar arquivos de ambiente
+.env
+
+# Ignorar arquivos de configuração
+config.ini
+
+# Ignorar arquivos de log
+logs/
+
+# Ignorar arquivos de backup
+backup/
+
+#Ambiente virtual
+venv/
+
+# Arquivos de cache e temporários do Python
+__pycache__/
+*.pyc
+
+# Arquivos de cache do Streamlit
+.streamlit/
