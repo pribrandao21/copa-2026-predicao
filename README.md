@@ -5,7 +5,7 @@
 Projeto desenvolvido para aplicar conceitos de **Sistemas de Informação** e **Business Intelligence**, construindo um pipeline ETL completo que une consumo de APIs esportivas, banco de dados relacional e análise preditiva.
 
 ## 💻 Sobre o Projeto
-O sistema simula e prevê os confrontos da Copa do Mundo de 2026 baseando-se no scout real e no desempenho individual de cada atleta (Gols, Assistências e Minutos Jogados). O pipeline processa esses dados para calcular a "Força de Elenco" de cada seleção e testa a assertividade do modelo contra os resultados reais dos jogos.
+O sistema prevê os confrontos da Copa do Mundo de 2026 baseando-se no scout real e no desempenho individual de cada atleta (Gols, Assistências e Minutos Jogados). O pipeline processa esses dados para calcular a "Força de Elenco" de cada seleção e testa a assertividade do modelo contra os resultados reais dos jogos.
 
 ### 🛠️ Stack Tecnológica
 * **Linguagem:** Python 3
